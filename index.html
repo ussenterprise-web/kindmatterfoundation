@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kind Matter Foundation</title>
+  <meta name="description" content="Kind Matter Foundation — helping children find shelter and care." />
+  <link rel="icon" href="/favicon.ico" />
+  <!-- Tailwind Play CDN for quick starter (no build required) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{
+      --color-primary:#E63946; /* primary */
+      --color-primary-700:#B4162A; /* dark */
+      --color-accent:#FF6B8A;
+      --color-bg-soft:#FFF5F8;
+      --color-text:#1F2933;
+    }
+    .hero-gradient{ background: linear-gradient(135deg,var(--color-primary),var(--color-accent)); }
+  </style>
+</head>
+<body class="antialiased text-[var(--color-text)] bg-[var(--color-bg-soft)]">
+  <header class="max-w-7xl mx-auto p-6 flex items-center justify-between">
+    <a href="/" class="flex items-center gap-3">
+      <img src="https://drive.google.com/uc?export=view&id=1ofMwNA5gC6sgBVYNqbBc2IJzB5CMFnnJ" alt="Kind Matter Foundation logo" class="h-12 w-auto" />
+      <span class="font-semibold text-xl">Kind Matter Foundation</span>
+    </a>
+    <nav class="space-x-4 hidden sm:block">
+      <a href="/about.html" class="text-sm hover:underline">About</a>
+      <a href="/programs.html" class="text-sm hover:underline">Programs</a>
+      <a href="/donate.html" class="text-sm font-semibold text-[var(--color-primary)]">Donate</a>
+      <a href="/contact.html" class="text-sm hover:underline">Contact</a>
+    </nav>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-6">
+    <section class="hero-gradient rounded-2xl text-white p-12 mt-6 shadow-lg">
+      <h1 class="text-4xl font-bold">Providing shelter and care to children in need</h1>
+      <p class="mt-4 text-lg max-w-2xl">We support emergency relief and long-term programs to help children and families affected by conflict and displacement.</p>
+      <div class="mt-6">
+        <a href="/donate.html" class="inline-block bg-white text-[var(--color-primary)] font-semibold px-6 py-3 rounded-lg shadow">Donate</a>
+        <a href="/programs.html" class="ml-3 inline-block border border-white text-white px-5 py-3 rounded-lg">Our programs</a>
+      </div>
+    </section>
+
+    <section class="mt-12 grid gap-6 sm:grid-cols-2">
+      <article class="bg-white rounded-xl p-6 shadow">
+        <h3 class="font-semibold">Our Mission</h3>
+        <p class="mt-2 text-sm">Kind Matter Foundation supports children affected by conflict and displacement through shelter, medical aid, and education programs.</p>
+      </article>
+      <article class="bg-white rounded-xl p-6 shadow">
+        <h3 class="font-semibold">Featured Program — Vietnam</h3>
+        <p class="mt-2 text-sm">Support community shelters and family reunification efforts in Vietnam.</p>
+        <a href="/vietnam.html" class="mt-3 inline-block text-sm text-[var(--color-primary)] hover:underline">Learn more →</a>
+      </article>
+    </section>
+  </main>
+
+  <footer class="max-w-7xl mx-auto p-6 mt-12 text-sm text-gray-600">
+    <div class="flex flex-col sm:flex-row sm:justify-between">
+      <div>© Kind Matter Foundation</div>
+      <div class="mt-2 sm:mt-0">EIN: 39-3169871</div>
+    </div>
+  </footer>
+</body>
+</html>

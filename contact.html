@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Contact</title><script src="https://cdn.tailwindcss.com"></script></head>
+<body class="bg-[var(--color-bg-soft)] text-[var(--color-text)]">
+  <main class="max-w-2xl mx-auto p-6">
+    <h1 class="text-2xl font-bold">Contact</h1>
+    <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="mt-4">
+      <input type="hidden" name="form-name" value="contact" />
+      <p class="hidden"><label>Don’t fill this out: <input name="bot-field" /></label></p>
+      <label class="block mt-3">Name<input name="name" required class="w-full mt-1 p-2 border rounded" /></label>
+      <label class="block mt-3">Email<input type="email" name="email" required class="w-full mt-1 p-2 border rounded" /></label>
+      <label class="block mt-3">Message<textarea name="message" rows="5" class="w-full mt-1 p-2 border rounded"></textarea></label>
+      <button type="submit" class="mt-4 bg-[var(--color-primary)] text-white px-4 py-2 rounded">Send</button>
+    </form>
+  </main>
+</body>
+</html>
